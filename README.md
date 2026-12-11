@@ -9,8 +9,8 @@ Engenheiro de Software | Em formação para Analista de SOC · Blue Team
 Detectar. Investigar. Responder. Documentar.
 
 └─$ ./status.sh
-[+] Pre Security (TryHackMe) ...... concluído
-[~] Trilha SOC (TryHackMe) ........ em andamento
+[+] SOC Level 1 (TryHackMe) ...... concluído
+[~] SAL1 (TryHackMe) ........ em andamento
 [~] Homelab de detecção ........... em construção
 [*] Disponível para vagas de Analista de SOC
 </pre>
@@ -18,11 +18,11 @@ Detectar. Investigar. Responder. Documentar.
 ## 🛡️ Sobre mim
 
 - Bacharel em **Engenharia de Software** pela UniCesumar (2026), em formação para **Analista de SOC / Blue Team**.
-- Concluí o **Bootcamp Santander – Cibersegurança do Zero à Prática** (DIO).
 - Faço projetos práticos em **laboratório controlado** e documento tudo: ambiente, procedimentos, evidências e mitigação.
 - Uso **Python** para entender e demonstrar conceitos de segurança, como criptografia e SQL injection.
 - Estudo **segurança ofensiva** (Desec Security) para entender o atacante e defender melhor.
-- 🔄 Agora estudando: **trilhas de SOC do TryHackMe** e montando meu **homelab de detecção** (Active Directory, Sysmon e SIEM).
+- 🔄 Agora estudando: certificação **SAL1 (TryHackMe)** e montando meu **homelab de detecção** (Active Directory, Sysmon e SIEM).
+- Concluí o **Bootcamp Santander – Cibersegurança do Zero à Prática** (DIO).
 
 ## 🧰 Ferramentas e tecnologias
 
@@ -69,23 +69,17 @@ Detectar. Investigar. Responder. Documentar.
 
 | Etapa | Status |
 |---|---|
-| Bootcamp Santander – Cibersegurança (DIO) | ✅ Concluído |
-| Desec Security: Introdução ao Pentest na Prática | ✅ Concluído |
 | TryHackMe: Pre Security | ✅ Concluído |
-| TryHackMe: Cyber Security 101 | 🔄 Em andamento |
-| TryHackMe: SOC Level 1 | ⏳ Próximo |
-| Homelab de detecção (AD + Sysmon + SIEM) | ⏳ Próximo |
+| TryHackMe: SOC Level 1 | ✅ Concluído |
+| Desec Security: Introdução ao Pentest na Prática | ✅ Concluído |
+| Bootcamp Santander – Cibersegurança (DIO) | ✅ Concluído |
+| TryHackMe: SAL1 | 🔄 Em andamento |
+| Homelab de detecção (AD + Sysmon + SIEM) | 🔄 Em construção |
 
 ## 🤝 Conecte-se comigo
 
 <div align="center">
   <a href="https://www.linkedin.com/in/matheusfermino-soc/" target="_blank"><img src="https://img.shields.io/badge/-Matheus%20Fermino-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </div>
-
-## 📊 Atividade
-
-<p align="center">
-  <img width="80%" src="https://streak-stats.demolab.com/?user=MatheusFerminoDS&theme=onedark&hide_border=true&locale=pt_BR" />
-</p>
 
 <h3 align="center">💻 Confira meus repositórios abaixo ⬇️</h3>
