@@ -9,9 +9,9 @@ Engenheiro de Software | Em formação para Analista de SOC · Blue Team
 Detectar. Investigar. Responder. Documentar.
 
 └─$ ./status.sh
-[+] SOC Level 1 (TryHackMe) ...... concluído
-[~] SAL1 (TryHackMe) ........ em andamento
-[~] Homelab de detecção ........... em construção
+[~] SOC Level 1 (TryHackMe) ........... em andamento
+[~] Pentest Profissional (Desec) ...... em andamento
+[~] Homelab de detecção ............... em construção
 [*] Disponível para vagas de Analista de SOC
 </pre>
 
@@ -21,7 +21,7 @@ Detectar. Investigar. Responder. Documentar.
 - Faço projetos práticos em **laboratório controlado** e documento tudo: ambiente, procedimentos, evidências e mitigação.
 - Uso **Python** para entender e demonstrar conceitos de segurança, como criptografia e SQL injection.
 - Estudo **segurança ofensiva** (Desec Security) para entender o atacante e defender melhor.
-- 🔄 Agora estudando: certificação **SAL1 (TryHackMe)** e montando meu **homelab de detecção** (Active Directory, Sysmon e SIEM).
+- 🔄 Agora estudando: trilha **SOC Level 1 (TryHackMe)** e montando meu **homelab de detecção** (Active Directory, Sysmon e SIEM).
 - Concluí o **Bootcamp Santander – Cibersegurança do Zero à Prática** (DIO).
 
 ## 🧰 Ferramentas e tecnologias
@@ -69,12 +69,12 @@ Detectar. Investigar. Responder. Documentar.
 
 | Etapa | Status |
 |---|---|
-| TryHackMe: Pre Security | ✅ Concluído |
-| TryHackMe: SOC Level 1 | ✅ Concluído |
-| Desec Security: Introdução ao Pentest na Prática | ✅ Concluído |
-| Bootcamp Santander – Cibersegurança (DIO) | ✅ Concluído |
-| TryHackMe: SAL1 | 🔄 Em andamento |
+| Bacharelado em Engenharia de Software (UniCesumar) | ✅ Concluído |
+| TryHackMe: Cyber Security 101 | 🔄 Em andamento |
+| TryHackMe: SOC Level 1 | 🔄 Em andamento |
+| Desec Security: Formação Pentest Profissional | 🔄 Em andamento |
 | Homelab de detecção (AD + Sysmon + SIEM) | 🔄 Em construção |
+| Bootcamp Santander – Cibersegurança (DIO) | ✅ Concluído |
 
 ## 🤝 Conecte-se comigo
 
