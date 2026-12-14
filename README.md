@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="./cyber-card-v2.svg" alt="Matheus Fermino — neofetch cyber card" width="100%" />
+<img src="./cyber-card-v3.svg" alt="Matheus Fermino — neofetch cyber card" width="100%" />
 
 <br/>
 
