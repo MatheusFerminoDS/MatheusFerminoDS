@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="940" height="250" viewBox="0 0 940 250">
+<defs><clipPath id="c"><circle cx="145" cy="125" r="88"/></clipPath><linearGradient id="ln" x1="0" x2="1"><stop offset="0" stop-color="#60519b"/><stop offset="1" stop-color="#60519b" stop-opacity="0"/></linearGradient></defs>
+<style>.dot{animation:p 2.4s ease-in-out infinite}@keyframes p{50%{opacity:.3}}.cur{animation:b 1.1s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width="940" height="250" rx="12" fill="#1e202c"/><rect x=".5" y=".5" width="939" height="249" rx="12" fill="none" stroke="#31323e"/>
+<text x="48" y="62" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13" fill="#60519b">~/whoami<tspan class="cur" fill="#bfc0d1">_</tspan></text>
+<text x="48" y="105" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="38" font-weight="600" fill="#bfc0d1" letter-spacing=".5">Matheus Fermino</text>
+<text x="48" y="134" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="17" fill="#8d8ea3">Analista de SOC  ·  Blue Team  ·  Engenheiro de Software</text>
+<rect x="48" y="152" width="420" height="1" fill="url(#ln)"/>
+<text x="48" y="180" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13"><tspan fill="#60519b">foco</tspan><tspan x="110" fill="#bfc0d1">Threat hunting · Incident response · Detecção</tspan></text>
+<text x="48" y="202" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13"><tspan fill="#60519b">lab</tspan><tspan x="110" fill="#bfc0d1">Active Directory · Sysmon · SIEM</tspan></text>
+<text x="48" y="224" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="13"><tspan fill="#60519b">stack</tspan><tspan x="110" fill="#bfc0d1">Python · Bash · Splunk · Wazuh · MITRE ATT&amp;CK</tspan></text>
+<circle class="dot" cx="822" cy="58" r="4" fill="#60519b"/><text x="834" y="62" font-family="'JetBrains Mono',Consolas,'Courier New',monospace" font-size="12" fill="#8d8ea3">online</text>
+</svg>

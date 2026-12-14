@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="./hero.svg" alt="Matheus Fermino — system online" width="100%" />
+<img src="./hero-v2.svg" alt="Matheus Fermino — system online" width="100%" />
 
 <a href="https://github.com/MatheusFerminoDS">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=BFC0D1&center=true&vCenter=true&width=720&lines=%3E+access+granted_;Matheus+Fermino+%7C+Analista+de+SOC+%C2%B7+Blue+Team;Threat+Hunting+%C2%B7+Incident+Response+%C2%B7+Detection;Detectar.+Investigar.+Responder.+Documentar." alt="Typing SVG" />
