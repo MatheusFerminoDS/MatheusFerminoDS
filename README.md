@@ -1,85 +1,87 @@
-# Olá, sou Matheus Fermino 👋
+<div align="center">
 
-<pre>
+<a href="https://github.com/MatheusFerminoDS">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=39FF14&center=true&vCenter=true&width=720&lines=%3E+access+granted_;Matheus+Fermino+%7C+Analista+de+SOC+Pleno;Blue+Team+%C2%B7+Threat+Hunting+%C2%B7+Incident+Response;Detectar.+Investigar.+Responder.+Documentar." alt="Typing SVG" />
+</a>
+
+<br/>
+
+<img src="./cyber-card.svg" alt="Matheus Fermino — neofetch cyber card" width="100%" />
+
+<br/>
+
+<a href="https://www.linkedin.com/in/matheusfermino-soc/"><img src="https://img.shields.io/badge/LinkedIn-matheusfermino--soc-00E5FF?style=for-the-badge&logo=linkedin&logoColor=00E5FF&labelColor=05080D" /></a>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-39FF14?style=for-the-badge&labelColor=05080D" />
+<img src="https://img.shields.io/badge/CLEARANCE-PLENO-FF2BD6?style=for-the-badge&labelColor=05080D" />
+
+</div>
+
+```console
 ┌──(matheus㉿soc-lab)-[~/blue-team]
-└─$ whoami
-Engenheiro de Software | Em formação para Analista de SOC · Blue Team
+└─$ cat /etc/motd
+[+] Etapa júnior ..................... CONCLUÍDA
+[+] Trilha SOC L1 + Pentest .......... CONCLUÍDA
+[+] Homelab de detecção .............. EM PRODUÇÃO
+[*] Analista de SOC Pleno · Blue Team  ATIVO
+```
 
-└─$ cat missao.txt
-Detectar. Investigar. Responder. Documentar.
+## `> whoami`
 
-└─$ ./status.sh
-[~] SOC Level 1 (TryHackMe) ........... em andamento
-[~] Pentest Profissional (Desec) ...... em andamento
-[~] Homelab de detecção ............... em construção
-[*] Disponível para vagas de Analista de SOC
-</pre>
+- 🛡️ **Analista de SOC Pleno / Blue Team**, Bacharel em **Engenharia de Software** (UniCesumar).
+- 🔎 Monitoramento, triagem e investigação de alertas, threat hunting e resposta a incidentes guiados pelo **MITRE ATT&CK**.
+- 🧪 Mantenho um **homelab de detecção** (Active Directory + Sysmon + SIEM) para simular ataques e escrever regras de detecção.
+- ⚔️ Base em **segurança ofensiva** (Desec Security) para pensar como o atacante e defender melhor.
+- 🐍 **Python** e **Bash** para automação de análise, enriquecimento de IOCs e laboratórios de segurança.
+- 📝 Tudo documentado: ambiente, procedimento, evidência e mitigação.
 
-## 🛡️ Sobre mim
+## `> ls ~/arsenal`
 
-- Bacharel em **Engenharia de Software** pela UniCesumar (2026), em formação para **Analista de SOC / Blue Team**.
-- Faço projetos práticos em **laboratório controlado** e documento tudo: ambiente, procedimentos, evidências e mitigação.
-- Uso **Python** para entender e demonstrar conceitos de segurança, como criptografia e SQL injection.
-- Estudo **segurança ofensiva** (Desec Security) para entender o atacante e defender melhor.
-- 🔄 Agora estudando: trilha **SOC Level 1 (TryHackMe)** e montando meu **homelab de detecção** (Active Directory, Sysmon e SIEM).
-- Concluí o **Bootcamp Santander – Cibersegurança do Zero à Prática** (DIO).
-
-## 🧰 Ferramentas e tecnologias
-
-<table><tr><td valign="top" width="50%">
-
-### Sistemas e Laboratório
 <div align="center">
-<img src="https://skillicons.dev/icons?i=linux,kali,windows,ubuntu&perline=4" />
-<br>
-<img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Medusa-6B7280?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Metasploitable%202-B91C1C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DVWA-374151?style=for-the-badge" />
+
+<img src="https://skillicons.dev/icons?i=linux,kali,windows,ubuntu,python,bash,powershell,sqlite,git,github,vscode&perline=11&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Splunk-05080D?style=for-the-badge&logo=splunk&logoColor=39FF14" />
+<img src="https://img.shields.io/badge/Wazuh-05080D?style=for-the-badge&logo=wazuh&logoColor=39FF14" />
+<img src="https://img.shields.io/badge/Sysmon-05080D?style=for-the-badge&logo=windows&logoColor=39FF14" />
+<img src="https://img.shields.io/badge/Wireshark-05080D?style=for-the-badge&logo=wireshark&logoColor=39FF14" />
+<img src="https://img.shields.io/badge/MITRE%20ATT%26CK-05080D?style=for-the-badge&logoColor=39FF14" />
+<br/>
+<img src="https://img.shields.io/badge/Nmap-05080D?style=for-the-badge&logoColor=00E5FF" />
+<img src="https://img.shields.io/badge/Metasploit-05080D?style=for-the-badge&logo=metasploit&logoColor=00E5FF" />
+<img src="https://img.shields.io/badge/Medusa-05080D?style=for-the-badge&logoColor=00E5FF" />
+<img src="https://img.shields.io/badge/DVWA-05080D?style=for-the-badge&logoColor=00E5FF" />
+<img src="https://img.shields.io/badge/VirtualBox-05080D?style=for-the-badge&logo=virtualbox&logoColor=00E5FF" />
+
 </div>
 
-</td><td valign="top" width="50%">
+## `> ls ~/ops`
 
-### Linguagens e Ferramentas
-<div align="center">
-<img src="https://skillicons.dev/icons?i=python,bash,sqlite,git,github,vscode&perline=6" />
-</div>
-
-</td></tr></table>
-
-### 📚 Estudando agora
-<div align="center">
-<img src="https://img.shields.io/badge/Splunk-000000?style=for-the-badge&logo=splunk&logoColor=white" />
-<img src="https://img.shields.io/badge/Wazuh-3595F6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Sysmon-0078D4?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-<img src="https://img.shields.io/badge/MITRE%20ATT%26CK-C41E3A?style=for-the-badge" />
-</div>
-
-## 📂 Projetos
-
-| Projeto | O que mostra |
+| Operação | Relatório |
 |---|---|
 | 🔐 [**Password Security Assessment**](https://github.com/MatheusFerminoDS/password_security_assessment) | Força bruta e password spraying contra FTP, SMB e aplicação web (Kali, Medusa, Nmap, Metasploitable 2, DVWA), com evidências e mitigação |
 | 🧪 [**Ransomware & Keylogger: Python Security Lab**](https://github.com/MatheusFerminoDS/Ransomware-Keylogger) | Simulação controlada de criptografia de arquivos (Fernet) e registro de entradas, com medidas defensivas |
 | 🛡️ [**Análise de Vulnerabilidades: SQL Injection**](https://github.com/MatheusFerminoDS/dio-agent-security-analysis) | Laboratório em Python e SQLite demonstrando SQL injection e a correção com consultas parametrizadas |
 
-## 🗺️ Trilha de aprendizado
+## `> cat ~/trail.log`
 
 | Etapa | Status |
 |---|---|
 | Bacharelado em Engenharia de Software (UniCesumar) | ✅ Concluído |
-| TryHackMe: Cyber Security 101 | 🔄 Em andamento |
-| TryHackMe: SOC Level 1 | 🔄 Em andamento |
-| Desec Security: Formação Pentest Profissional | 🔄 Em andamento |
-| Homelab de detecção (AD + Sysmon + SIEM) | 🔄 Em construção |
 | Bootcamp Santander – Cibersegurança (DIO) | ✅ Concluído |
-
-## 🤝 Conecte-se comigo
+| TryHackMe: Cyber Security 101 | ✅ Concluído |
+| TryHackMe: SOC Level 1 | ✅ Concluído |
+| Desec Security: Formação Pentest Profissional | ✅ Concluído |
+| Homelab de detecção (AD + Sysmon + SIEM) | ✅ Em produção |
+| **Etapa Júnior → Analista de SOC Pleno** | 🟢 Ativo |
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/matheusfermino-soc/" target="_blank"><img src="https://img.shields.io/badge/-Matheus%20Fermino-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</div>
 
-<h3 align="center">💻 Confira meus repositórios abaixo ⬇️</h3>
+```diff
++ Detectar. Investigar. Responder. Documentar.
+```
+
+<sub>`└─$ exit` · conexão encerrada com segurança 🔒</sub>
+
+</div>
